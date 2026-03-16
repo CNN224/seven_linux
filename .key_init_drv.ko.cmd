@@ -1,0 +1,1 @@
+cmd_/home/book/linux/nfs/test_cnn/seven_bsp/key_init_drv.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/linux/nfs/test_cnn/seven_bsp/key_init_drv.ko /home/book/linux/nfs/test_cnn/seven_bsp/key_init_drv.o /home/book/linux/nfs/test_cnn/seven_bsp/key_init_drv.mod.o

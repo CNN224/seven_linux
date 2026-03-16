@@ -1,0 +1,3 @@
+kernel//home/book/linux/nfs/test_cnn/seven_bsp/pwm_alarm_drv.ko
+kernel//home/book/linux/nfs/test_cnn/seven_bsp/key_init_drv.ko
+kernel//home/book/linux/nfs/test_cnn/seven_bsp/mpu6050_i2c_drv.ko
